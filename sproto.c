@@ -118,7 +118,7 @@ toword(const uint8_t * p) {
 
 static inline size_t
 todword(const uint8_t *p) {
-	return p[0] | p[1]<<8 | p[2]<<16 | p[3]<<24;
+	return p[0] | p[1]<<8 | p[2]<<16 | (uint32_t)p[3]<<24;
 }
 
 static int
